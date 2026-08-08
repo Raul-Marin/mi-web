@@ -57,7 +57,7 @@ function App() {
             <p className="animate-rise font-display text-5xl font-bold tracking-tighter text-white sm:text-6xl md:text-8xl lg:text-9xl">
               Kairo
             </p>
-            <h1 className="animate-rise-delay-1 mt-6 max-w-2xl font-display text-3xl font-medium tracking-tight text-white/95 sm:text-4xl md:text-5xl">
+            <h1 className="animate-rise-delay-1 mt-6 max-w-2xl font-display text-4xl font-medium tracking-tight text-white/95 sm:text-5xl md:text-6xl">
               Espacios de trabajo que respiran claridad.
             </h1>
             <p className="animate-rise-delay-2 mt-5 max-w-md text-base leading-relaxed text-white/75 md:text-lg">
